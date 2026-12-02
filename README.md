@@ -6,8 +6,8 @@
 
 🇬🇧 **English** | [🇹🇷 Türkçe](README.tr.md)
 
-[![Status](https://img.shields.io/badge/Stage-Prototype_%2F_MVP-f59e0b?style=for-the-badge)](https://github.com/MTEmr)
-[![Visibility](https://img.shields.io/badge/Source_Code-Private-1f2937?style=for-the-badge&logo=github)](https://github.com/MTEmr)
+[![Status](https://img.shields.io/badge/Stage-Prototype_%2F_MVP-f59e0b?style=for-the-badge)](https://github.com/MEmretoprak)
+[![Visibility](https://img.shields.io/badge/Source_Code-Private-1f2937?style=for-the-badge&logo=github)](https://github.com/MEmretoprak)
 [![Flutter](https://img.shields.io/badge/Flutter-Material_3-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
 [![Dart](https://img.shields.io/badge/Dart-3.9+-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev/)
 
@@ -96,4 +96,4 @@ flowchart LR
 
 ## Contact
 
-For updates or collaboration inquiries, feel free to reach out via [GitHub (@MTEmr)](https://github.com/MTEmr).
+For updates or collaboration inquiries, feel free to reach out via [GitHub (@MEmretoprak)](https://github.com/MEmretoprak).

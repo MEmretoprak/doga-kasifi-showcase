@@ -6,8 +6,8 @@
 
 [🇬🇧 English](README.md) | 🇹🇷 **Türkçe**
 
-[![Durum](https://img.shields.io/badge/A%C5%9Fama-Prototip_%2F_MVP-f59e0b?style=for-the-badge)](https://github.com/MTEmr)
-[![Görünürlük](https://img.shields.io/badge/Kaynak_Kod-Private-1f2937?style=for-the-badge&logo=github)](https://github.com/MTEmr)
+[![Durum](https://img.shields.io/badge/A%C5%9Fama-Prototip_%2F_MVP-f59e0b?style=for-the-badge)](https://github.com/MEmretoprak)
+[![Görünürlük](https://img.shields.io/badge/Kaynak_Kod-Private-1f2937?style=for-the-badge&logo=github)](https://github.com/MEmretoprak)
 [![Flutter](https://img.shields.io/badge/Flutter-Material_3-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
 [![Dart](https://img.shields.io/badge/Dart-3.9+-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev/)
 
@@ -96,4 +96,4 @@ flowchart LR
 
 ## İletişim
 
-Proje güncellemeleri veya iş birliği için [GitHub (@MTEmr)](https://github.com/MTEmr) üzerinden iletişime geçebilirsiniz.
+Proje güncellemeleri veya iş birliği için [GitHub (@MEmretoprak)](https://github.com/MEmretoprak) üzerinden iletişime geçebilirsiniz.
